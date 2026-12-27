@@ -1,30 +1,25 @@
 # Dmytro Zatsatynin
 
-**Independent AI developer · Reinforcement learning · Game theory · Applied analytics**
+**Independent AI developer from Ukraine, based in Europe.**
 
-Based in Germany. I build software and research prototypes that turn complex decision problems into measurable, inspectable systems. My background in law, analytical work and operations informs my approach to software: clear requirements, verifiable data, reproducible experiments and evidence before claims.
+I build research software for decision-making under uncertainty, combining reinforcement learning, numerical methods and desktop analytics. My background in law and operations shapes my approach to engineering: reproducible experiments, measurable results and careful validation.
 
 ## Selected projects
 
-| Project | Focus | Current evidence |
+| Project | What I build | Current evidence |
 |---|---|---|
-| [Verifiable Learning AI](https://github.com/zatsarynin/verifiable-learning-ai) | Self-play reinforcement learning, model evaluation and GPU optimization | 1.57M simulated heads-up hands; 6.77% controlled throughput gain; exact checkpoint reload checks |
-| [GTO Studio](https://github.com/zatsarynin/gto-studio-portfolio) | PyQt5 decision-analysis workbench, Rust solver integration and research tooling | Local v2 desktop application with six workspaces and integration tests |
-| [Poker EV](https://github.com/zatsarynin/poker-ev-portfolio) | Retrospective hand-history analytics and decision review | Independently developed Python desktop application, analytics engine, SQLite storage and packaged executable |
+| [Verifiable Learning AI](https://github.com/Zatsarynin/verifiable-learning-ai) | Self-play reinforcement learning and GPU optimization | 1.57M simulated heads-up hands; 6.77% controlled throughput gain; exact checkpoint reload checks |
+| [GTO Studio](https://github.com/Zatsarynin/gto-studio-portfolio) | Desktop research workbench with Rust solver integration | Local PyQt5 v2 application with six workspaces and integration tests |
+| [Poker EV](https://github.com/Zatsarynin/poker-ev-portfolio) | Offline hand-history analytics and decision review | Independently developed Python application, SQLite data layer and packaged desktop executable |
 
-## Engineering focus
+## Technical focus
 
-- Python, PyQt5, Rust-based solver integration and SQLite data pipelines
-- Reinforcement learning, neural-network training and evaluation, game-theory research
-- Reproducible experiments, data validation, CUDA performance measurement and resource-aware optimization
-- Desktop product development, visual analytics and offline educational workflows
+- **Machine learning:** reinforcement learning, neural-network evaluation, self-play
+- **Systems:** Python, CUDA performance measurement, Rust solver integration, SQLite
+- **Engineering:** numerical validation, reproducibility, resource-aware optimization
 
-I use existing research with attribution and distinguish measured results from proposed features. I am particularly interested in building practical, reliable applications from mathematical and machine-learning research.
+## Collaboration
 
-## Let's collaborate
+Open to research partnerships, technical collaboration and compute support, especially in reinforcement learning, numerical computing and GPU optimization. [Start a discussion](https://github.com/Zatsarynin/verifiable-learning-ai/issues).
 
-I am open to technical collaboration, research partnerships and compute support. I'm especially interested in working with developers and researchers in reinforcement learning, numerical methods, Rust, GPU optimization and applied educational technology.
-
-Start a discussion in the [research portfolio issues](https://github.com/zatsarynin/verifiable-learning-ai/issues), or contact me through GitHub via the relevant project. I welcome constructive technical feedback and opportunities to build together.
-
-Each showcase contains original descriptive material only. Private data, trained weights and third-party code are not publicly distributed. The projects are oriented toward offline analysis and education.
+These are public technical portfolios of locally developed software and research for offline education. Source distribution and trained weights are not included.
