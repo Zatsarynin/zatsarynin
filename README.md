@@ -8,9 +8,9 @@ Based in Germany. I build software and research prototypes that turn complex dec
 
 | Project | Focus | Current evidence |
 |---|---|---|
-| [Verifiable Learning AI](https://github.com/zatsarynin-dot/verifiable-learning-ai) | Self-play reinforcement learning, model evaluation and GPU optimization | 1.57M simulated heads-up hands; 6.77% controlled throughput gain; exact checkpoint reload checks |
-| [GTO Studio](https://github.com/zatsarynin-dot/gto-studio-portfolio) | PyQt5 decision-analysis workbench, Rust solver integration and research tooling | Local v2 desktop application with six workspaces and integration tests |
-| [Poker EV](https://github.com/zatsarynin-dot/poker-ev-portfolio) | Retrospective hand-history analytics and decision review | Independently developed Python desktop application, analytics engine, SQLite storage and packaged executable |
+| [Verifiable Learning AI](https://github.com/zatsarynin/verifiable-learning-ai) | Self-play reinforcement learning, model evaluation and GPU optimization | 1.57M simulated heads-up hands; 6.77% controlled throughput gain; exact checkpoint reload checks |
+| [GTO Studio](https://github.com/zatsarynin/gto-studio-portfolio) | PyQt5 decision-analysis workbench, Rust solver integration and research tooling | Local v2 desktop application with six workspaces and integration tests |
+| [Poker EV](https://github.com/zatsarynin/poker-ev-portfolio) | Retrospective hand-history analytics and decision review | Independently developed Python desktop application, analytics engine, SQLite storage and packaged executable |
 
 ## Engineering focus
 
@@ -25,6 +25,6 @@ I use existing research with attribution and distinguish measured results from p
 
 I am open to technical collaboration, research partnerships and compute support. I'm especially interested in working with developers and researchers in reinforcement learning, numerical methods, Rust, GPU optimization and applied educational technology.
 
-Start a discussion in the [research portfolio issues](https://github.com/zatsarynin-dot/verifiable-learning-ai/issues), or contact me through GitHub via the relevant project. I welcome constructive technical feedback and opportunities to build together.
+Start a discussion in the [research portfolio issues](https://github.com/zatsarynin/verifiable-learning-ai/issues), or contact me through GitHub via the relevant project. I welcome constructive technical feedback and opportunities to build together.
 
 Each showcase contains original descriptive material only. Private data, trained weights and third-party code are not publicly distributed. The projects are oriented toward offline analysis and education.
