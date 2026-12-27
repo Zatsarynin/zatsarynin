@@ -18,8 +18,10 @@ I build research software for decision-making under uncertainty, combining reinf
 - **Systems:** Python, CUDA performance measurement, Rust solver integration, SQLite
 - **Engineering:** numerical validation, reproducibility, resource-aware optimization
 
-## Collaboration
+## Open to Collaboration & Research Support
 
-Open to research partnerships, technical collaboration and compute support, especially in reinforcement learning, numerical computing and GPU optimization. [Start a discussion](https://github.com/Zatsarynin/verifiable-learning-ai/issues).
+I welcome collaboration with researchers, engineers and partners interested in advancing reproducible AI learning and offline poker analytics. GPU compute access, technical expertise, and research funding are particularly valuable in accelerating independent experiments and validation. If you share this vision, let’s connect.
+
+[Start a discussion on GitHub](https://github.com/Zatsarynin/verifiable-learning-ai/issues)
 
 These are public technical portfolios of locally developed software and research for offline education. Source distribution and trained weights are not included.
